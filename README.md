@@ -15,3 +15,5 @@ AI 生成图片的实测经验手册：提示词结构、角色一致性（角�
 推广链接：[RackNerd 便宜 VPS](https://my.racknerd.com/aff.php?aff=5534&pid=952) — 这是作者的推广（AFF）链接：通过它购买，作者可能获得佣金，你的购买价格不变。不想用推广链接，可自行搜索 RackNerd 官网购买。
 
 在线工具箱：https://www.tvpps.com
+
+仓库地址：https://github.com/tvppscom/muse-image-gen-guide
