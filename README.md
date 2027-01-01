@@ -45,6 +45,14 @@ AI 生成图片的实测经验手册：提示词结构、角色一致性（角�
 - [ ] 手脚手指正常、无多余人物、无乱码文字、无水印
 - [ ] 不合格不发图说明放行；自动重画最多1次，再不合格停下报告
 
+## Muse 邀请码（新用户 48 小时内）
+
+刚注册 Muse 的朋友注意：邀请码要在注册后 48 小时内兑换，入口是 Muse App「设置 > Redeem referral code」，或网页版「Settings > General > Usage > Redeem invite code」。
+
+作者的邀请码：**`5UKIIR`**。披露：这是作者本人的邀请码，按 Muse 邀请页当前条款，兑换成功时双方都有词元奖励；奖励数和剩余名额以邀请页显示为准，填不了说明名额已用完或已过 48 小时。
+
+New to Muse? Redeem an invite code within 48 hours of joining (App: Settings > Redeem referral code). My code: **`5UKIIR`** — disclosure: this is my own code, and under Muse's current invite terms both sides get bonus tokens when redemption succeeds.
+
 ## 2026-12-31 更新
 
 - 主手册瘦身并修正旧编号数量、只用原话模式、A/B/C/D失败分类；历史明细移到 references/历史与明细.md。
